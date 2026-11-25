@@ -262,16 +262,20 @@ Los cambios se registran en [CHANGELOG.md](CHANGELOG.md).
 
 ## Cómo citar
 
+Si usa `academic-peer-review` en su investigación, cítelo así:
+
 ```bibtex
-@software{menegidio_academic_peer_review,
-  author  = {Menegidio, Fabiano Bezerra},
-  title   = {academic-peer-review: AI-assisted academic peer review with deterministic audits},
-  year    = {2026},
+@software{academic_peer_review,
+  author  = {{LaBiOmicS -- Laboratory of Bioinformatics and Omics Sciences, University of Mogi das Cruzes}},
+  title   = {{academic-peer-review}: AI-assisted academic peer review with deterministic audits},
   version = {1.4.1},
-  url     = {https://github.com/LaBiOmicS/academic-peer-review},
-  note    = {LaBiOmicS, Universidade de Mogi das Cruzes}
+  year    = {2026},
+  url     = {https://github.com/LaBiOmicS/academic-peer-review}
 }
 ```
+
+Ajuste `version` a la versión que usó. En GitHub, el botón **Cite this repository** da la misma referencia en otros
+formatos (APA y BibTeX), a partir de [`CITATION.cff`](CITATION.cff).
 
 ## Licencia y autoría
 
